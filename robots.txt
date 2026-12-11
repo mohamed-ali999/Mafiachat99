@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /media-b3dea2f6de.js
-
-Sitemap: https://mohamed-ali999.github.io/Mafiachat99/sitemap.xml
