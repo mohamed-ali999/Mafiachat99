@@ -2078,6 +2078,12 @@ html[data-theme="light"] #msgList .m.mine .bub .acts svg,html[data-theme="light"
 #msgList .m.mine .bub .txt{background:none!important;background-image:none!important}
 .die i:not(.on){background:transparent!important;box-shadow:none!important}
 .bs-logo-img{width:58px;height:58px;border-radius:16px;object-fit:contain;box-shadow:0 8px 24px rgba(139,92,246,.28)}
+/* v90: kill purple text-block in both themes for own messages */
+html[data-theme="light"] #msgList .m.mine .bub .txt,html[data-theme="light"] #msgList .m.prem.mine .bub .txt,html[data-theme="dark"] #msgList .m.mine .bub .txt,html[data-theme="dark"] #msgList .m.prem.mine .bub .txt{background:none!important;background-image:none!important}
+html[data-theme="dark"] #msgList .m.mine .bub .txt,html[data-theme="dark"] #msgList .m.prem.mine .bub .txt{color:#efe9ff!important}
+html[data-theme="dark"] #msgList .m.mine .bub .who,html[data-theme="dark"] #msgList .m.prem.mine .bub .who{color:#efe9ff!important}
+html[data-theme="dark"] #msgList .m.mine .bub .t,html[data-theme="dark"] #msgList .m.prem.mine .bub .t{color:#bdb2d8!important}
+html[data-theme="dark"] #msgList .m.mine .bub .acts button,html[data-theme="dark"] #msgList .m.prem.mine .bub .acts button{color:#c9bfe4!important}
 </style>
 <div id="snakeView">
   <div class="snhead"><button class="x" id="snX" type="button">✕</button><b>السلم والثعبان</b><span class="cnt" id="snWins"></span></div>
