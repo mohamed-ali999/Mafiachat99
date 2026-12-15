@@ -303,7 +303,9 @@ body.booting #landing{visibility:visible !important;}
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://mohamed-ali999.github.io/Mafiachat99/#org","name":"شات قروب العواطلية","alternateName":"MafiaChat99","url":"https://mohamed-ali999.github.io/Mafiachat99/","description":"شات عربي مجاني بغرف دردشة ومايكات صوتية وأصدقاء وألعاب.","logo":"https://mohamed-ali999.github.io/Mafiachat99/icon-192.png"},{"@type":"WebSite","@id":"https://mohamed-ali999.github.io/Mafiachat99/#website","name":"شات قروب العواطلية","alternateName":"MafiaChat99","url":"https://mohamed-ali999.github.io/Mafiachat99/","inLanguage":"ar","publisher":{"@id":"https://mohamed-ali999.github.io/Mafiachat99/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://mohamed-ali999.github.io/Mafiachat99/?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"WebApplication","@id":"https://mohamed-ali999.github.io/Mafiachat99/#app","name":"شات قروب العواطلية","url":"https://mohamed-ali999.github.io/Mafiachat99/","applicationCategory":"SocialNetworkingApplication","operatingSystem":"Web","inLanguage":"ar","browserRequirements":"Requires JavaScript and a modern browser","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}},{"@type":"FAQPage","@id":"https://mohamed-ali999.github.io/Mafiachat99/#faq","inLanguage":"ar","mainEntity":[{"@type":"Question","name":"إيه هو شات قروب العواطلية؟","acceptedAnswer":{"@type":"Answer","text":"شات عربي مجاني بغرف دردشة عامة وغرف بكلمة سر، وفيه مايكات صوتية ورسايل خاصة وستوري وألعاب ومسابقات وبوت ذكاء اصطناعي بيرد على أسئلتك."}},{"@type":"Question","name":"محتاج أحمل تطبيق عشان أدخل الشات؟","acceptedAnswer":{"@type":"Answer","text":"لأ، الشات بيفتح من المتصفح على الموبايل والكمبيوتر بدون أي تحميل. تقدر تدخل كزائر من غير تسجيل، أو تعمل حساب باسمك تحفظ بيه أصدقاءك ونقاطك."}},{"@type":"Question","name":"محتاج أسجل عشان أدخل؟","acceptedAnswer":{"@type":"Answer","text":"مش لازم. تقدر تدخل كزائر باسم مستعار على طول، أو تعمل حساب عشان تحفظ ملفك ونقاطك وأصدقاءك."}},{"@type":"Question","name":"فيه شات صوتي ومايكات؟","acceptedAnswer":{"@type":"Answer","text":"أيوه، كل غرفة فيها مقاعد مايك، وتقدر تطلع على المايك وتتكلم مع اللي في الغرفة بعد ما تسمح للمتصفح بالوصول للمايك."}},{"@type":"Question","name":"فيه ألعاب ومسابقات جوه الشات؟","acceptedAnswer":{"@type":"Answer","text":"أيوه، فيه شطرنج وسودوكو ودومينو ولودو والسلم والثعبان وحجر ورقة مقص ومختبر العناصر، وكمان مسابقات واستطلاعات في الغرف."}},{"@type":"Question","name":"الموقع شغال على الموبايل؟","acceptedAnswer":{"@type":"Answer","text":"أيوه، الموقع متظبط على الموبايل والكمبيوتر وبيفتح من المتصفح على طول بدون أي تحميل."}},{"@type":"Question","name":"الموقع مجاني ولا فيه اشتراك؟","acceptedAnswer":{"@type":"Answer","text":"الموقع مجاني بالكامل ومفيش اشتراك مدفوع. النقاط والذهب اللي بتكسبهم من التفاعل والمسابقات بتصرفهم في المتجر على الهدايا والإطارات."}}]}]}</script>
 </head>
-<body class="pre">
+<body class="pre booting">
+<div id="bootSplash" aria-hidden="true"><img class="bs-logo-img" src="icon-192.png" alt=""><div class="bs-name">شات قروب العواطلية</div><div class="bs-spin"></div></div>
+<script>setTimeout(function(){try{if(!document.body.classList.contains("booting"))return;document.body.classList.remove("booting");var s=document.getElementById("bootSplash");s&&s.remove();var a=document.getElementById("authScreen");a&&a.classList.remove("hidden")}catch(e){}},9000)</script>
 <script>
 (function(){var b=document.body,sp=document.getElementById("bootSplash"),uid="",mode="";
 try{uid=localStorage.getItem("md_authuid")||"";mode=localStorage.getItem("md_authmode")||"";if(!uid){for(var _k in localStorage){if(String(_k).indexOf("firebase:authUser:")===0){uid="fb";mode="account";break}}}}catch(e){}
@@ -416,7 +418,6 @@ if(sp)try{sp.remove()}catch(e){}
       <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v12H7l-3 3V5z"/></svg>
       <span class="dmbadge hidden" id="dmBadge">0</span>
     </button>
-    <button class="iconbtn hb" id="btnSearch" title="بحث في الرسايل" aria-label="بحث في الرسايل"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.6 16.6L21 21"/></svg></button>
     <button class="iconbtn hb" id="btnRefresh" title="تحديث">
       <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg>
     </button>
@@ -2066,6 +2067,17 @@ const ALCH={"elements":[{"id":"earth","n":"تراب","e":"🌍"},{"id":"water","
 [data-theme="light"] #msgList .m.prem:not(.mine) .bub .txt,[data-theme="light"] #msgList .m.prem:not(.mine) .bub .who,[data-theme="light"] #msgList .m.prem:not(.mine) .bub .t,[data-theme="light"] #msgList .m.prem:not(.mine) .bub .meta{color:#1f1f1f!important}
 [data-theme="light"] #msgList .m.prem:not(.mine) .bub .acts button{color:#5b5470!important}
 #msgList .m.prem .bub .acts svg{stroke:currentColor!important}
+
+/* v87: own messages look like any other member (no purple), dice pips fixed */
+html #msgList .m.mine .bub,html #msgList .m.prem.mine .bub,html[data-theme="light"] #msgList .m.mine .bub,html[data-theme="light"] #msgList .m.prem.mine .bub,html[data-theme="dark"] #msgList .m.mine .bub,html[data-theme="dark"] #msgList .m.prem.mine .bub{background:transparent!important;background-image:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;color:inherit!important}
+html[data-theme="light"] #msgList .m.mine .bub .txt,html[data-theme="light"] #msgList .m.prem.mine .bub .txt{color:#1f1f1f!important}
+html[data-theme="light"] #msgList .m.mine .bub .who,html[data-theme="light"] #msgList .m.prem.mine .bub .who{color:#1f1f1f!important}
+html[data-theme="light"] #msgList .m.mine .bub .t,html[data-theme="light"] #msgList .m.prem.mine .bub .t{color:#1f1f1f!important}
+html[data-theme="light"] #msgList .m.mine .bub .acts button,html[data-theme="light"] #msgList .m.prem.mine .bub .acts button{color:#5b5470!important}
+html[data-theme="light"] #msgList .m.mine .bub .acts svg,html[data-theme="light"] #msgList .m.prem.mine .bub .acts svg{stroke:currentColor!important}
+#msgList .m.mine .bub .txt{background:none!important;background-image:none!important}
+.die i:not(.on){background:transparent!important;box-shadow:none!important}
+.bs-logo-img{width:58px;height:58px;border-radius:16px;object-fit:contain;box-shadow:0 8px 24px rgba(139,92,246,.28)}
 </style>
 <div id="snakeView">
   <div class="snhead"><button class="x" id="snX" type="button">✕</button><b>السلم والثعبان</b><span class="cnt" id="snWins"></span></div>
