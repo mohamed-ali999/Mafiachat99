@@ -2043,6 +2043,10 @@ const ALCH={"elements":[{"id":"earth","n":"تراب","e":"🌍"},{"id":"water","
 .mentionitem:hover,.mentionitem:focus{background:rgba(139,92,246,.16)}
 [data-theme="light"] .mentionbox{background:#fff;border-color:#e2dbf4}
 [data-theme="light"] .mentionitem{color:#1a1430}
+
+/* ===== v83: constrain injected site logo image ===== */
+.logo img{width:100%;height:100%;object-fit:contain;display:block;border-radius:15px}
+.brand .logo{overflow:hidden}
 </style>
 <div id="snakeView">
   <div class="snhead"><button class="x" id="snX" type="button">✕</button><b>السلم والثعبان</b><span class="cnt" id="snWins"></span></div>
