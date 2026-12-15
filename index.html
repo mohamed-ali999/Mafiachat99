@@ -2047,6 +2047,14 @@ const ALCH={"elements":[{"id":"earth","n":"تراب","e":"🌍"},{"id":"water","
 /* ===== v83: constrain injected site logo image ===== */
 .logo img{width:100%;height:100%;object-fit:contain;display:block;border-radius:15px}
 .brand .logo{overflow:hidden}
+
+/* ===== v84 light theme shop cards ===== */
+[data-theme="light"] .shopcard{background:#fff!important;border:1px solid #e6e0f6!important;color:#1a1430!important;box-shadow:0 2px 10px rgba(109,40,217,.06)}
+[data-theme="light"] .shopcard.on{border-color:#b9a6f0!important;box-shadow:0 4px 16px rgba(109,40,217,.14)}
+[data-theme="light"] .shopcard b,[data-theme="light"] .shopcard .nm,[data-theme="light"] .shopcard .shopnm{color:#1a1430!important}
+[data-theme="light"] .shopcard .hint,[data-theme="light"] .shopcard .gprice,[data-theme="light"] .shopcard small{color:#5b5470!important}
+[data-theme="light"] .shopcard .btn.ghost{background:#f1ecfd!important;color:#4b4560!important;border-color:#e2dbf4!important}
+[data-theme="light"] #shopView .shopgrid .btn[disabled]{background:#eceaf2!important;color:#6b6484!important}
 </style>
 <div id="snakeView">
   <div class="snhead"><button class="x" id="snX" type="button">✕</button><b>السلم والثعبان</b><span class="cnt" id="snWins"></span></div>
