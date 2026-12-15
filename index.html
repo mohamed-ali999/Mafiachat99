@@ -2055,6 +2055,17 @@ const ALCH={"elements":[{"id":"earth","n":"تراب","e":"🌍"},{"id":"water","
 [data-theme="light"] .shopcard .hint,[data-theme="light"] .shopcard .gprice,[data-theme="light"] .shopcard small{color:#5b5470!important}
 [data-theme="light"] .shopcard .btn.ghost{background:#f1ecfd!important;color:#4b4560!important;border-color:#e2dbf4!important}
 [data-theme="light"] #shopView .shopgrid .btn[disabled]{background:#eceaf2!important;color:#6b6484!important}
+
+/* ===== v85: remove prem row sweep, readable text on purple bubble ===== */
+#msgList .m.prem{background:none!important;background-image:none!important;animation:none!important;box-shadow:none!important}
+#msgList .m.prem::before,#msgList .m.prem::after{display:none!important;content:none!important;background:none!important;animation:none!important}
+[data-theme="dark"] #msgList .m.prem .bub .txt,[data-theme="dark"] #msgList .m.prem .bub .who,[data-theme="dark"] #msgList .m.prem .bub .t,[data-theme="dark"] #msgList .m.prem .bub .meta{color:#fff!important}
+[data-theme="dark"] #msgList .m.prem .bub .acts button{color:rgba(255,255,255,.9)!important}
+[data-theme="light"] #msgList .m.prem.mine .bub .txt,[data-theme="light"] #msgList .m.prem.mine .bub .who,[data-theme="light"] #msgList .m.prem.mine .bub .t,[data-theme="light"] #msgList .m.prem.mine .bub .meta{color:#fff!important}
+[data-theme="light"] #msgList .m.prem.mine .bub .acts button{color:rgba(255,255,255,.92)!important}
+[data-theme="light"] #msgList .m.prem:not(.mine) .bub .txt,[data-theme="light"] #msgList .m.prem:not(.mine) .bub .who,[data-theme="light"] #msgList .m.prem:not(.mine) .bub .t,[data-theme="light"] #msgList .m.prem:not(.mine) .bub .meta{color:#1f1f1f!important}
+[data-theme="light"] #msgList .m.prem:not(.mine) .bub .acts button{color:#5b5470!important}
+#msgList .m.prem .bub .acts svg{stroke:currentColor!important}
 </style>
 <div id="snakeView">
   <div class="snhead"><button class="x" id="snX" type="button">✕</button><b>السلم والثعبان</b><span class="cnt" id="snWins"></span></div>
